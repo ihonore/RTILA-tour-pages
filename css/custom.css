@@ -450,6 +450,42 @@ thead {
   cursor: pointer;
 }
 
+/* custom usetiful button styles */
+.btn-visible {
+  opacity: 1 !important;
+  left: initial;
+  animation: 250ms ease 0s 1 normal none running fade-in;
+  display: block !important;
+}
+
+.usetifulBtn {
+  display: none;
+  padding: 8px 21px;
+  background: rgb(56, 125, 255);
+  color: rgb(255, 255, 255);
+  position: fixed;
+  z-index: 2147483646;
+  bottom: 20px;
+  right: 20px;
+  font-size: calc(14px * 1.2);
+  font-family: inherit;
+  border-radius: 24px;
+  border: 0px;
+  box-shadow: rgb(0 0 0 / 15%) 0px 3px 12px;
+  cursor: pointer;
+  text-decoration: none;
+  opacity: 0;
+  animation: fade-out 250ms;
+}
+
+.usetifulBtn:hover {
+  text-decoration: none;
+  transform: scale(1.02);
+  color: white;
+  background: rgb(2, 75, 211);
+}
+/* custom usetiful button styles */
+
 /* ======Bots page========= */
 
 .bots-section label {
